@@ -1,0 +1,27 @@
+{
+  "project": "ORBITAL SIGNAL",
+  "sprint": "001",
+  "version": "0.1.0",
+  "icons": [
+    "browser",
+    "calculator",
+    "camera",
+    "clock",
+    "contacts",
+    "files",
+    "gallery",
+    "messages",
+    "phone",
+    "settings"
+  ],
+  "components": [
+    "brackets",
+    "connector",
+    "node",
+    "orbital-ring",
+    "radar",
+    "signal-dot",
+    "target",
+    "terminal"
+  ]
+}
