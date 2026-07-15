@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>PRI-008 Data Ticks</title>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M80 48V64M104 48V56M152 200V208M176 192V208M48 80H64M48 104H56M200 152H208M192 176H208"/>
+  </g>
+
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>PRI-011 Terminal Frame</title>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M56 48H184L208 72V184L184 208H72L48 184V72L56 48Z"/>
+    <path d="M72 72H184M72 184H184"/>
+  </g>
+
+</svg>

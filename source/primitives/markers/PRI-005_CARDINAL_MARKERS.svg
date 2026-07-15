@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>PRI-005 Cardinal Markers</title>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M128 28V76M128 180V228M28 128H76M180 128H228"/>
+  </g>
+
+</svg>

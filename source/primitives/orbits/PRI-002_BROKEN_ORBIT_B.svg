@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>PRI-002 Broken Orbit B</title>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M64 96A72 72 0 0 1 104 62"/>
+    <path d="M152 58A72 72 0 0 1 196 100"/>
+    <path d="M198 152A72 72 0 0 1 160 194"/>
+    <path d="M104 198A72 72 0 0 1 60 154"/>
+  </g>
+
+</svg>

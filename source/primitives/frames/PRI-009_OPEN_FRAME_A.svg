@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>PRI-009 Open Frame A</title>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M48 88V48H88M168 48H208V88M48 168V208H88M168 208H208V168"/>
+  </g>
+
+</svg>

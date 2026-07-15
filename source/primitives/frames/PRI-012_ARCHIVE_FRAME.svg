@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>PRI-012 Archive Frame</title>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M48 72H104L120 88H208V184L184 208H72L48 184V72Z"/>
+    <path d="M72 120H184M72 152H152"/>
+  </g>
+
+</svg>

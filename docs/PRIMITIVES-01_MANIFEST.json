@@ -1,0 +1,89 @@
+{
+  "project": "ORBITAL SIGNAL",
+  "pack": "Primitive Pack 01",
+  "revision": "0A",
+  "count": 16,
+  "status": "APPROVED FOUNDATION",
+  "primitives": [
+    {
+      "id": "PRI-009",
+      "name": "PRI-009_OPEN_FRAME_A",
+      "path": "source/primitives/frames/PRI-009_OPEN_FRAME_A.svg"
+    },
+    {
+      "id": "PRI-010",
+      "name": "PRI-010_OPEN_FRAME_B",
+      "path": "source/primitives/frames/PRI-010_OPEN_FRAME_B.svg"
+    },
+    {
+      "id": "PRI-011",
+      "name": "PRI-011_TERMINAL_FRAME",
+      "path": "source/primitives/frames/PRI-011_TERMINAL_FRAME.svg"
+    },
+    {
+      "id": "PRI-012",
+      "name": "PRI-012_ARCHIVE_FRAME",
+      "path": "source/primitives/frames/PRI-012_ARCHIVE_FRAME.svg"
+    },
+    {
+      "id": "PRI-005",
+      "name": "PRI-005_CARDINAL_MARKERS",
+      "path": "source/primitives/markers/PRI-005_CARDINAL_MARKERS.svg"
+    },
+    {
+      "id": "PRI-006",
+      "name": "PRI-006_OFFSET_MARKERS",
+      "path": "source/primitives/markers/PRI-006_OFFSET_MARKERS.svg"
+    },
+    {
+      "id": "PRI-007",
+      "name": "PRI-007_SIGNAL_SCAR",
+      "path": "source/primitives/markers/PRI-007_SIGNAL_SCAR.svg"
+    },
+    {
+      "id": "PRI-008",
+      "name": "PRI-008_DATA_TICKS",
+      "path": "source/primitives/markers/PRI-008_DATA_TICKS.svg"
+    },
+    {
+      "id": "PRI-013",
+      "name": "PRI-013_NODE_SOLID",
+      "path": "source/primitives/nodes/PRI-013_NODE_SOLID.svg"
+    },
+    {
+      "id": "PRI-014",
+      "name": "PRI-014_NODE_VOID",
+      "path": "source/primitives/nodes/PRI-014_NODE_VOID.svg"
+    },
+    {
+      "id": "PRI-015",
+      "name": "PRI-015_NODE_ACTIVE",
+      "path": "source/primitives/nodes/PRI-015_NODE_ACTIVE.svg"
+    },
+    {
+      "id": "PRI-016",
+      "name": "PRI-016_NODE_WARNING",
+      "path": "source/primitives/nodes/PRI-016_NODE_WARNING.svg"
+    },
+    {
+      "id": "PRI-001",
+      "name": "PRI-001_BROKEN_ORBIT_A",
+      "path": "source/primitives/orbits/PRI-001_BROKEN_ORBIT_A.svg"
+    },
+    {
+      "id": "PRI-002",
+      "name": "PRI-002_BROKEN_ORBIT_B",
+      "path": "source/primitives/orbits/PRI-002_BROKEN_ORBIT_B.svg"
+    },
+    {
+      "id": "PRI-003",
+      "name": "PRI-003_HALF_ORBIT_LEFT",
+      "path": "source/primitives/orbits/PRI-003_HALF_ORBIT_LEFT.svg"
+    },
+    {
+      "id": "PRI-004",
+      "name": "PRI-004_HALF_ORBIT_RIGHT",
+      "path": "source/primitives/orbits/PRI-004_HALF_ORBIT_RIGHT.svg"
+    }
+  ]
+}
