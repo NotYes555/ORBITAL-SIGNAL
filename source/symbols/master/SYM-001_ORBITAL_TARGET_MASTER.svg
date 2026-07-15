@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>ORBITAL SIGNAL — SYM-001 Master Symbol</title>
+  <desc>Abstract orbital target formed by a central node, interrupted orbital arcs, and orthogonal signal markers.</desc>
+
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- Orthogonal markers -->
+    <path d="M128 28V78"/>
+    <path d="M128 178V228"/>
+    <path d="M28 128H78"/>
+    <path d="M178 128H228"/>
+
+    <!-- Broken orbital arcs -->
+    <path d="M84 73A72 72 0 0 1 118 57"/>
+    <path d="M151 59A72 72 0 0 1 197 105"/>
+    <path d="M199 148A72 72 0 0 1 157 197"/>
+    <path d="M104 199A72 72 0 0 1 58 151"/>
+  </g>
+
+  <!-- Central node -->
+  <circle cx="128" cy="128" r="26" fill="#E6F1F0"/>
+
+  <!-- Signal scar / active node -->
+  <rect x="122" y="84" width="12" height="12" fill="#00FF9C"/>
+</svg>
