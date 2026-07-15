@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>ICO-002 Message Relay</title>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M64 88H192V152H96L64 184V88Z"/>
+    <path d="M96 112H160M96 136H144"/>
+  </g>
+  <rect x="168" y="104" width="12" height="12" fill="#D7FF00"/>
+
+</svg>

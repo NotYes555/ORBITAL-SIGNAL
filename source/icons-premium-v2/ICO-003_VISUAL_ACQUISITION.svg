@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>ICO-003 Visual Acquisition</title>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M80 72H176L192 88V168L176 184H80L64 168V88L80 72Z"/>
+    <path d="M128 96V112M128 144V160M96 128H112M144 128H160"/>
+    <path d="M112 128A16 16 0 0 1 128 112"/>
+    <path d="M128 144A16 16 0 0 1 144 128"/>
+  </g>
+  <circle cx="128" cy="128" r="8" fill="#E6F1F0"/>
+  <rect x="176" y="80" width="12" height="12" fill="#FFC400"/>
+
+</svg>

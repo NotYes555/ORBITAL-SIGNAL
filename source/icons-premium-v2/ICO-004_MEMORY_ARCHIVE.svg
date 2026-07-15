@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>ICO-004 Memory Archive</title>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M72 64H168L184 80V184H72V64Z"/>
+    <path d="M168 64V80H184"/>
+    <path d="M96 112H160M96 144H144"/>
+  </g>
+  <rect x="88" y="80" width="12" height="12" fill="#7CFF00"/>
+
+</svg>

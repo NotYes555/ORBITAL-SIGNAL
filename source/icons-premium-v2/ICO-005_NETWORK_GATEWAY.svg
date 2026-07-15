@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>ICO-005 Network Gateway</title>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M80 48H176L208 80V176L176 208H80L48 176V80L80 48Z"/>
+    <path d="M128 72V104M128 152V184M72 128H104M152 128H184"/>
+    <path d="M96 96L160 160M160 96L96 160"/>
+  </g>
+  <circle cx="128" cy="128" r="10" fill="#00D8FF"/>
+  <rect x="176" y="72" width="12" height="12" fill="#D7FF00"/>
+
+</svg>

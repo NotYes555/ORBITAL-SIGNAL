@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>ICO-001 Voice Relay</title>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M72 88V72H184V88"/>
+    <path d="M72 168V184H184V168"/>
+    <path d="M96 72V184M160 72V184"/>
+    <path d="M112 112H144M112 144H144"/>
+  </g>
+  <circle cx="128" cy="128" r="12" fill="#7CFF00"/>
+  <rect x="184" y="120" width="12" height="12" fill="#E6F1F0"/>
+
+</svg>

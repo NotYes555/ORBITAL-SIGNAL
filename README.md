@@ -1,25 +1,13 @@
-# ORBITAL SIGNAL — SYM-001
+# ORBITAL SIGNAL — Premium Icons V2
 
-Approved master symbol package.
+Second premium icon pass with a more minimal, sterile, post-human tone.
 
-## Files
-
-```text
-source/symbols/master/
-└── SYM-001_ORBITAL_TARGET_MASTER.svg
-
-source/symbols/variants/
-├── SYM-001_ORBITAL_TARGET_PRIMARY.svg
-├── SYM-001_ORBITAL_TARGET_ACTIVE.svg
-├── SYM-001_ORBITAL_TARGET_INACTIVE.svg
-└── SYM-001_ORBITAL_TARGET_SMALL.svg
-
-docs/
-└── SYM-001_SPEC.md
-```
+## Included
+- 5 SVG icons
+- preview sheet
+- manifest
 
 ## Suggested commit
-
 ```text
-OS-006: Approve and add SYM-001 Orbital Target master symbol
+OS-006: Add premium icons v2 visual pass
 ```

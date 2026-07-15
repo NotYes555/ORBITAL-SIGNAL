@@ -1,0 +1,26 @@
+{
+  "project": "ORBITAL SIGNAL",
+  "pack": "Premium Icons V2",
+  "count": 5,
+  "style": [
+    "minimal",
+    "aseptic",
+    "post-human",
+    "liturgical"
+  ],
+  "colors": {
+    "acid_green": "#7CFF00",
+    "acid_yellow": "#D7FF00",
+    "amber": "#FFC400",
+    "cyan": "#00D8FF",
+    "line": "#E6F1F0",
+    "void": "#080B0D"
+  },
+  "icons": [
+    "ICO-001_VOICE_RELAY.svg",
+    "ICO-002_MESSAGE_RELAY.svg",
+    "ICO-003_VISUAL_ACQUISITION.svg",
+    "ICO-004_MEMORY_ARCHIVE.svg",
+    "ICO-005_NETWORK_GATEWAY.svg"
+  ]
+}
