@@ -1,0 +1,109 @@
+{
+  "project": "ORBITAL SIGNAL",
+  "version": "0.2.0",
+  "build_status": "RECOVERED",
+  "icons": [
+    {
+      "node": "NODE-01",
+      "name": "app-template",
+      "file": "source/icons/app-template.svg",
+      "sha256": "a6f75cca67bd41f0c433451dc967961251ef601b4122bf9a008e47233c162bd0"
+    },
+    {
+      "node": "NODE-02",
+      "name": "brackets",
+      "file": "source/icons/brackets.svg",
+      "sha256": "86dcfd4d1ed383e701933e6ddae55128cdbd80d42f53810396a6ddace2d056b6"
+    },
+    {
+      "node": "NODE-03",
+      "name": "browser",
+      "file": "source/icons/browser.svg",
+      "sha256": "b9b2f72ab81b7fe27165197cb61410a96a5a5ff5112adc127d9749efd7de0963"
+    },
+    {
+      "node": "NODE-04",
+      "name": "calculator",
+      "file": "source/icons/calculator.svg",
+      "sha256": "27b1e2b3935de6af7c55e28137a5526fa55f36ab246aee20509b2ff074f843e3"
+    },
+    {
+      "node": "NODE-05",
+      "name": "camera",
+      "file": "source/icons/camera.svg",
+      "sha256": "a1940569b4380c2d5f81a3dd3edde4d8a3206cf3ddaba096b2655f58147a190e"
+    },
+    {
+      "node": "NODE-06",
+      "name": "clock",
+      "file": "source/icons/clock.svg",
+      "sha256": "f1d7f4cad1b675d83580a4d179f89cdf3813b3f04cf4c525c235bd9cced74343"
+    },
+    {
+      "node": "NODE-07",
+      "name": "connector",
+      "file": "source/icons/connector.svg",
+      "sha256": "e1b4ef386b0b2884077bd00132e47bf8ad6a776925956e00b9ffcc9908a30037"
+    },
+    {
+      "node": "NODE-08",
+      "name": "contacts",
+      "file": "source/icons/contacts.svg",
+      "sha256": "2b52588161be968966ead32a9a52c885cc2da691d419c101f29df1cfacda5379"
+    },
+    {
+      "node": "NODE-09",
+      "name": "files",
+      "file": "source/icons/files.svg",
+      "sha256": "027802b053ff53941343ee97cd525a6f2d489af5e8057c137d0a161a1c27a0fd"
+    },
+    {
+      "node": "NODE-10",
+      "name": "gallery",
+      "file": "source/icons/gallery.svg",
+      "sha256": "ace7d55538c5fe370dea7d1d9bbaee23407ee2745297906da52009ce7cd3143f"
+    },
+    {
+      "node": "NODE-11",
+      "name": "node",
+      "file": "source/icons/node.svg",
+      "sha256": "11b1602f88159d39aa42c015218cde7a9e7d767b64b6332d56270fa729f685d6"
+    },
+    {
+      "node": "NODE-12",
+      "name": "phone",
+      "file": "source/icons/phone.svg",
+      "sha256": "7590dbc124d830fcdc4cbc71d39c12dd1633c3cf0721b02f0aad17b8fdbc700c"
+    },
+    {
+      "node": "NODE-13",
+      "name": "radar",
+      "file": "source/icons/radar.svg",
+      "sha256": "96273b45af9d600d04904e1656e030b61d0120f025a8025df9bb4f461de2b93f"
+    },
+    {
+      "node": "NODE-14",
+      "name": "settings",
+      "file": "source/icons/settings.svg",
+      "sha256": "2df669025c7317cc8150baa9caa567fddbbe563a3bf0699ccc26824f2bb9bb21"
+    },
+    {
+      "node": "NODE-15",
+      "name": "signal-dot",
+      "file": "source/icons/signal-dot.svg",
+      "sha256": "56d5508c940f52ea8550743573b8fd0d79794c7bd2a11a27b2fd832292a31ea0"
+    },
+    {
+      "node": "NODE-16",
+      "name": "target",
+      "file": "source/icons/target.svg",
+      "sha256": "005aa593f75100de90a7506e0b1c63ee1c17c2f71d1f7f83df65905622a47f57"
+    },
+    {
+      "node": "NODE-17",
+      "name": "terminal",
+      "file": "source/icons/terminal.svg",
+      "sha256": "ad431243e85770020db145a148d6ff665c8d5c5e5b4cf8f7da5cb07cc9335ef7"
+    }
+  ]
+}
