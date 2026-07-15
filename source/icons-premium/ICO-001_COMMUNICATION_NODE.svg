@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>ICO-001 Communication Node</title>
+  <desc>ORBITAL SIGNAL premium icon derived from SYM-001 and Primitive Pack 01.</desc>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M56 72H176L200 96V160L176 184H80L56 160V72Z"/>
+    <path d="M88 104H152M88 136H136"/>
+    <path d="M160 88V112M184 112H160"/>
+    <path d="M96 184L80 208"/>
+  </g>
+  <circle cx="168" cy="136" r="10" fill="#00FF9C"/>
+  <rect x="118" y="58" width="12" height="12" fill="#E6F1F0"/>
+
+</svg>

@@ -1,0 +1,34 @@
+{
+  "project": "ORBITAL SIGNAL",
+  "pack": "Premium Icons 01",
+  "revision": "0A",
+  "status": "APPROVED CANDIDATES",
+  "count": 5,
+  "icons": [
+    {
+      "id": "ICO-001",
+      "file": "ICO-001_COMMUNICATION_NODE.svg",
+      "role": "Communication Node"
+    },
+    {
+      "id": "ICO-002",
+      "file": "ICO-002_TRANSMISSION_MODULE.svg",
+      "role": "Transmission Module"
+    },
+    {
+      "id": "ICO-003",
+      "file": "ICO-003_OPTICAL_SENSOR.svg",
+      "role": "Optical Sensor"
+    },
+    {
+      "id": "ICO-004",
+      "file": "ICO-004_ARCHIVE_MODULE.svg",
+      "role": "Archive Module"
+    },
+    {
+      "id": "ICO-005",
+      "file": "ICO-005_GATEWAY.svg",
+      "role": "Gateway"
+    }
+  ]
+}

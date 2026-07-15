@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <title>ICO-003 Optical Sensor</title>
+  <desc>ORBITAL SIGNAL premium icon derived from SYM-001 and Primitive Pack 01.</desc>
+  <g stroke="#E6F1F0" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M56 88H88L104 64H152L168 88H200V184H56V88Z"/>
+    <path d="M96 136A32 32 0 0 1 128 104"/>
+    <path d="M128 168A32 32 0 0 1 160 136"/>
+    <path d="M128 88V104M128 168V184M80 136H96M160 136H176"/>
+  </g>
+  <circle cx="128" cy="136" r="16" fill="#E6F1F0"/>
+  <rect x="176" y="104" width="12" height="12" fill="#FFC400"/>
+
+</svg>
